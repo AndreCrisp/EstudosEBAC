@@ -5,7 +5,7 @@
 }
 
 :root {
-    --bakc-card-color: #FBFBFBFD;
+    --back-card-color: #FBFBFBFD;
     --body-color: rgba(119, 116, 116, 0.568);
 }
 
@@ -18,7 +18,7 @@ body {
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    background-color: var(--bakc-card-color);
+    background-color: var(--back-card-color);
     max-width: 30vh;
     margin: 30vh auto auto auto;
     border-radius: 5px;
